@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "id": "aleksqqqfrags",
+  "version": "${version}",
+  "name": "AleksqqqFrags Client",
+  "description": "A minimal client mod with a Watermark HUD module and a ClickGUI menu (default keybind: semicolon).",
+  "authors": [
+    "Aleksqqq"
+  ],
+  "contact": {},
+  "license": "MIT",
+  "icon": "assets/aleksqqqfrags/icon.png",
+  "environment": "client",
+  "entrypoints": {
+    "main": [
+      "com.aleksqqq.fragsclient.FragsClient"
+    ],
+    "client": [
+      "com.aleksqqq.fragsclient.client.FragsClientClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.9",
+    "minecraft": "~1.21.1",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
